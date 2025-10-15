@@ -27,14 +27,17 @@ libc = "0.2.175"
 lazy_static = "1.4.0"
 
 [dependencies.sdl3-sys]
-version = "0.5"
+git = "https://codeberg.org/abnormalmaps/sdl3-sys-rs.git"
+branch = "android-fix-old"
 
 [dependencies.sdl3-image-sys]
-version = "0.2"
+git = "https://codeberg.org/abnormalmaps/sdl3-sys-rs.git"
+branch = "android-fix-old"
 optional = true
 
 [dependencies.sdl3-ttf-sys]
-version = "0.2"
+git = "https://codeberg.org/abnormalmaps/sdl3-sys-rs.git"
+branch = "android-fix-old"
 optional = true
 
 [dependencies.c_vec]
